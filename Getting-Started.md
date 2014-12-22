@@ -87,7 +87,6 @@ So basically, from now on your build process will be something like:
  1. cd build-release; make;
  1. nao_sync -r tank
  1. Launch the robot through button presses
- 1. (Depending on what you're doing) Connect to the robot via [[Offnao]] and track its progress
 
 ## Changing to Debug Build (or changing build type generally)
 
