@@ -23,9 +23,7 @@ Before you begin you need to have a few dependencies installed namely: cmake and
 
 Get our repository and run the build script by copy and pasting the following:
 
-TODO: update this link
-
-    git clone git@github.com:UNSWComputing/rUNSWift.git runswift
+    git clone git@github.com:UNSWComputing/rUNSWift2014CodeRelease.git runswift
     cd runswift
     bin/build_setup.sh
 
