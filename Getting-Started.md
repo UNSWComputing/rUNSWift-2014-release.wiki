@@ -57,15 +57,15 @@ You can edit the code from Eclipse CDT. The benefit is it is easier to navigate 
 
 ## Syncing with the robot
 
-Make sure the robot you are syncing with has been set up - check [[Robots]]. If you are syncing with Tank:
+The basic command is:
 
-    nao_sync <args> tank
+    nao_sync <args> <robotname>
 
 or
 
-    nao_sync <args> -b build-relwithdebinfo tank
+    nao_sync <args> -b build-relwithdebinfo <robotname>
 
-The first is for normal execution, the second is if you want debugging symbols (it will sync from the build-relwithdebinfo directory instead, so make sure you run 'make' there instead of in your build-release directory). You should learn more about the other nao_sync flags with `nao_sync --help`. Typically, you will run `nao_sync -r tank` to sync runswift.
+The first is for normal execution, the second is if you want debugging symbols (it will sync from the build-relwithdebinfo directory instead, so make sure you run 'make' there instead of in your build-release directory). You should learn more about the other nao_sync flags with `nao_sync --help`. Typically, you will run `nao_sync -r apollo` to sync runswift to the robot named "apollo".
 
 ## Running the code
 
