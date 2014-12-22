@@ -1,0 +1,1 @@
+These can be found in perception (just a legacy location as it was originally only used for vision). For more information, see the Motion section on Kinematics: https://github.com/UNSWComputing/rUNSWift/wiki/Motion#wiki-kinematics
