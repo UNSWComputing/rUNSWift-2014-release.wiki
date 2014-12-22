@@ -6,7 +6,7 @@ Team rUNSWift
 December 2014
 
 
-Table of Contents:
+## Table of Contents:
 
 [[ Getting Started ]]
 
