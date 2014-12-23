@@ -31,7 +31,7 @@ There are two file concepts that need to be known when doing a colour calibratio
 In the Kernel Options we can create a new kernel, load an old one or save the changes.
 
 #### Kernels and NNMCs
-This creates a new kernel with no calibration settings, this would result in it thinking that any colour is unclassified.  As you edit this it will start making changes in memory.  To save these changes you can click save, this will overwrite your default kernel or save as to save it to a specific location.  If you want to open a specific kernel you can use the open item. ** Note: You will only be making changes to the kernel that is selected in the radio boxes and using save/new will only affect the current camera.  E.g. if I select save while top is selected only the top kernel is saved. **
+This creates a new kernel with no calibration settings, this would result in it thinking that any colour is unclassified.  As you edit this it will start making changes in memory.  To save these changes you can click save, this will overwrite your default kernel or save as to save it to a specific location.  If you want to open a specific kernel you can use the open item. **Note: You will only be making changes to the kernel that is selected in the radio boxes and using save/new will only affect the current camera.  E.g. if I select save while top is selected only the top kernel is saved.**
 
 When saving the kernel an nnmc file is generated and placed into the correct position so the next time the robot is loaded it should have the latest calibration on it.  If you use the kernel "Save as" the nnmc file is not generated. 
 
@@ -63,6 +63,7 @@ The first approach is change the default for everyone. This can be done by chang
 You can also change the calibration used on the command line.  @Sean how do you do this again in the command line runswift <something here>.
 
 You can also define specific option files for specific robots in their config files.  For example, in one of our robots we have defined the following config changes. 
+
     [player]
     number=3
     team=18
@@ -86,4 +87,4 @@ You can also define specific option files for specific robots in their config fi
     cameraRollTop=-0.17
     bodyPitch=2.12`
 
-You can see that we have defined a specific bottom camera calibration for our starbuck robot.  These are located at /image/home/nao/data/configs/<robotname>.cfg
+You can see that we have defined a specific bottom camera calibration for our starbuck robot.  These are located at /image/home/nao/data/configs/\<robotname\>.cfg
