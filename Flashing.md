@@ -27,6 +27,16 @@ You should have your codebase set up (if not, go to [[Getting Started]]). Now, r
 This will set up ssh keys and load libagent and rUNSWift. You can now run the rUNSWift code via chest button presses or by ssh-ing in.
 
 Verify that the code works - you're done!
+
+### Wifi Note:
+Syncing with nao_sync -s will replace connman with an init script that sets the wifi details manually. If you are running into problems with this, run these commands to undo it and restart the robot.
+
+    ```
+    sudo rc-update del runswiftwireless default
+    sudo rc-update add connman boot
+    ```
+
+You can then control the wifi through the nao's web interface.
 _________________________________________________
 
 ## Alternative flashing methods
