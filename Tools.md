@@ -1,5 +1,14 @@
 [[ Offnao ]]
 
+## Syncing
+To sync to the robots, we use the nao_sync command. The best way to learn what it does is to read it (bin/nao_sync), but generally speaking you pass it a robot name and some flags depending on what you want to sync over. The important ones:
+* -d: deletes what's on the robot
+* -s: Does an initial sync (copies over the things we need in /etc/ for example).
+* -a: Syncs libagent (note that on the robot you need to run `nao restart` if you change libagent)
+* -r: Syncs the runswift binary
+
+Passing no args will sync the home folder of the robot over (which is all you need if you only change config files or python code): `nao_sync myrobot`
+
 ## Colour Calibration
 
 Many components of the perception code currently rely heavily on the colour calibration for the robot.  For example, determining the robots on the fields uses the colours of the jersey's to determine the team they are on, as well as the field edge code using the green to determine where the edge of the field is.  Therefore, a proper calibration of the robot is crucial to making sure that it is able to detect all components of the game.
